@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">Coin Volcano</string>
+    <string name="no_internet">No internet connection\nPlease try again later</string>
+    <string name="try_again">Try Again</string>
+    <string name="about">
+Discover Coin Volcano, an exciting puzzle game that combines two classic game modes: Match 3 and Find the Pair.
+\n
+\nMatch three or more identical items, test your memory by finding matching pairs, and progress through challenging levels. Earn in-game coins as you play and spend them on helpful bonuses to overcome difficult challenges.
+\n
+\nGame features:
+\n
+\n- Two engaging game modes: Match 3 and Find the Pair.
+\n- Multiple levels with increasing difficulty.
+\n- In-game currency earned through gameplay.
+\n- Helpful bonuses to support your progress.
+\n- Simple and intuitive gameplay.
+\n- A combination of logic, memory, and strategy.
+\n
+\nWhether you enjoy solving puzzles or testing your memory, Coin Volcano offers an entertaining experience for casual puzzle lovers.
+\n
+\nComplete levels, collect coins, use bonuses, and challenge yourself in Coin Volcano!
+    </string>
+</resources>
