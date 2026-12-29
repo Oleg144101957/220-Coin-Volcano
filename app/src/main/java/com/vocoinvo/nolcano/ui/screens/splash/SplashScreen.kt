@@ -31,14 +31,13 @@ import androidx.core.content.ContextCompat
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.compose.LocalLifecycleOwner
 import androidx.lifecycle.repeatOnLifecycle
+import com.vocoinvo.nolcano.util.CustomTabsUtil
 import com.vocoinvo.nolcano.MainActivity
 import com.vocoinvo.nolcano.model.data.LoadingState
 import com.vocoinvo.nolcano.ui.elements.Background
 import com.vocoinvo.nolcano.ui.elements.LoadingBar
 import com.vocoinvo.nolcano.ui.elements.PredictionBall
 import com.vocoinvo.nolcano.util.lockOrientation
-import kotlinx.coroutines.delay
-import kotlin.time.Duration.Companion.milliseconds
 
 @Composable
 fun SplashScreen(
@@ -76,7 +75,6 @@ fun SplashScreen(
     }
 
     LaunchedEffect(viewModel) {
-        delay(2000.milliseconds)
         viewModel.load()
     }
 
@@ -113,7 +111,9 @@ fun SplashScreen(
                     LoadingState.InitState -> Unit
                     LoadingState.HomeState -> currentOnHomeScreen()
                     LoadingState.NoNetworkState -> currentOnNoNetworkScreen()
-                    is LoadingState.ContentState -> {}
+                    is LoadingState.ContentState -> {
+                        CustomTabsUtil.openCustomTab(context, state.url)
+                    }
                 }
             }
         }

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "679693628443",
+    "project_id": "coin-volcano-27034",
+    "storage_bucket": "coin-volcano-27034.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:679693628443:android:5878a66c337e8c888ef4be",
+        "android_client_info": {
+          "package_name": "com.vocoinvo.nolcano"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDvZP2H471zKOxa9VDtFwrG-pYhzQ6L5Ps"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
